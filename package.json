@@ -24,7 +24,7 @@
     "typescript": "^5.9.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.2.4",
+    "@biomejs/biome": "^2.2.6",
     "husky": "^9.1.7",
     "sharp": "^0.34.4",
     "stylelint": "^16.24.0",
